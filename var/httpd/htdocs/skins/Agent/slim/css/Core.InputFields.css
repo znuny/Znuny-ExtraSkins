@@ -12,13 +12,17 @@ did not receive this file, see https://www.gnu.org/licenses/gpl-3.0.txt.
  * @section     Input Fields
  */
 
-@media screen,projection,tv,handheld {
+@media screen,
+projection,
+tv,
+handheld {
 
-    div.Row .Field > div:not(.InputField_Container):not(.TooltipErrorMessage) {
+    div.Row .Field>div:not(.InputField_Container):not(.TooltipErrorMessage) {
         flex-wrap: wrap;
     }
 
-    div.Row label, div.Row .Field {
+    div.Row label,
+    div.Row .Field {
         flex-direction: row;
     }
 

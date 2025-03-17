@@ -11,9 +11,14 @@ did not receive this file, see https://www.gnu.org/licenses/gpl-3.0.txt.
  * @section     Grid
  */
 
- @media screen,projection,tv,handheld {
- 
-    .LayoutFixedSidebar > .ContentColumn, .LayoutFixedSidebar > .ContentColumn > .card, .Content .ContentColumn {
+@media screen,
+projection,
+tv,
+handheld {
+
+    .LayoutFixedSidebar>.ContentColumn,
+    .LayoutFixedSidebar>.ContentColumn>.card,
+    .Content .ContentColumn {
         padding: 15px var(--main-page-padding)
     }
 
@@ -21,19 +26,21 @@ did not receive this file, see https://www.gnu.org/licenses/gpl-3.0.txt.
         padding: 10px var(--padding-lg);
     }
 
-    form .card-item > div, fieldset .card-item > .field-wrapper {
+    form .card-item>div,
+    fieldset .card-item>.field-wrapper {
         padding-bottom: var(--padding-sm);
     }
 
-    .LayoutPopup > .Header {
+    .LayoutPopup>.Header {
         padding: 10px var(--padding-lg);
-        background:var(--color-grey14);
+        background: var(--color-grey14);
     }
 
-    Popup .WidgetSimple .Content, .RealPopup .WidgetSimple .Content {
+    Popup .WidgetSimple .Content,
+    .RealPopup .WidgetSimple .Content {
         padding: 0;
     }
-    
+
     /*Highlight DFs*/
     .dynamic-field-col.div.card-item {
         background: none;
@@ -48,23 +55,28 @@ did not receive this file, see https://www.gnu.org/licenses/gpl-3.0.txt.
     }
 
     @media (min-width: 1600px) {
-        .card-title, h2.card-title {
+
+        .card-title,
+        h2.card-title {
             display: none;
         }
+
         .col-wide-33 {
             width: 25%;
             max-width: calc(25% - var(--margin-lg));
         }
+
         .col-wide-25 {
             width: 25%;
             max-width: calc(25% - var(--margin-lg));
         }
+
         /*Just added to prevnt changes to the template - in the addon */
         .col-wide-50 {
             width: 25%;
             max-width: calc(25% - var(--margin-lg));
         }
-        
+
         .col-wide-66.dynamic-field-col {
             width: 100%;
             max-width: 100%;

@@ -10,8 +10,11 @@ did not receive this file, see http://www.gnu.org/licenses/agpl.txt.
  * @package     Skin "Slim"
  * @section     Ticket Details
  */
-@media screen,projection,tv,handheld {
- 
+@media screen,
+projection,
+tv,
+handheld {
+
     #ArticleItems .WidgetSimple .Content .ArticleMailContent .Avatar {
         display: flex;
         width: 100%;

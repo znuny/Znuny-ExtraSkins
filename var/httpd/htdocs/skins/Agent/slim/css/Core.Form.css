@@ -10,28 +10,32 @@ did not receive this file, see http://www.gnu.org/licenses/agpl.txt.
  * @package     Skin "Slim"
  * @section     Forms
  */
- @media screen,
- projection,
- tv,
- handheld {
-    .card div.Field, .card-item div.Field {
+@media screen,
+projection,
+tv,
+handheld {
+
+    .card div.Field,
+    .card-item div.Field {
         min-width: auto;
     }
-     .SmallBox,
-     .MessageBrowser,
-     .MessageBox,
-     .ACLNote {
-         padding: 10px var(--padding-lg);
-     }
- 
-     .card-item-wrapper .card-item {
-         gap: var(--gap-xs);
-     }
-     @media (min-width: 1201px) {
-         .LayoutPopup > .Content:not(.LayoutFixedSidebar) .card-item {
-             margin: 0;
-             border-radius: 0;
-             padding: 3px var(--padding-lg);
-         }
-     }
- }
+
+    .SmallBox,
+    .MessageBrowser,
+    .MessageBox,
+    .ACLNote {
+        padding: 10px var(--padding-lg);
+    }
+
+    .card-item-wrapper .card-item {
+        gap: var(--gap-xs);
+    }
+
+    @media (min-width: 1201px) {
+        .LayoutPopup>.Content:not(.LayoutFixedSidebar) .card-item {
+            margin: 0;
+            border-radius: 0;
+            padding: 3px var(--padding-lg);
+        }
+    }
+}

@@ -1,0 +1,33 @@
+/*
+Copyright (C) 2012 Znuny GmbH, https://znuny.com/
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (GPL). If you
+did not receive this file, see https://www.gnu.org/licenses/gpl-3.0.txt.
+*/
+
+/**
+ * @package     Skin "Slim-Dark"
+ * @section     Input Fields
+ */
+
+@media screen,
+projection,
+tv,
+handheld {
+
+    div.Row .Field>div:not(.InputField_Container):not(.TooltipErrorMessage) {
+        flex-wrap: wrap;
+    }
+
+    div.Row label,
+    div.Row .Field {
+        flex-direction: row;
+    }
+
+    .Field select,
+    form select {
+        margin: 0;
+        padding: 2px;
+    }
+}
