@@ -1,7 +1,7 @@
-image: registry.znuny.com/znuny/internal/docker-znuny-ci:7.2
+image: registry.znuny.com/znuny/internal/docker-znuny-ci:7.5
 
 include:
   - project: $INCLUDE_PROJECT
-    file: '/templates/gitlab/default/default.yml'
+    file: $INCLUDE_FILE
 
 
