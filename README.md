@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  ![Build status](https://badge.proxy.znuny.com/Znuny-ExtraSkins/private-migration-rel-7_5)
+  ![Build status](https://badge.proxy.znuny.com/Znuny-ExtraSkins/dev)
 </div>
 
 Znuny-ExtraSkins
